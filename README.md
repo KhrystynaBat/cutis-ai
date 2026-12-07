@@ -53,26 +53,28 @@
 ## Результати моделей
 
 | Модель | Accuracy | Macro F1 |
-|---|---|---|
+|:---|:---:|:---:|
 | AlexNet | 0,806 | 0,637 |
 | VGGNet | 0,815 | 0,645 |
 | ResNet | 0,809 | 0,649 |
 | DenseNet | 0,816 | 0,672 |
 | Ансамбль AlexNet + VGGNet + ResNet + DenseNet | 0,830 | 0,685 |
-| Ансамбль AlexNet + ResNet + DenseNet | **0,831** | **0,693** |
+| **Ансамбль AlexNet + ResNet + DenseNet** | **0,831** | **0,693** |
+
+Для системи обрано ансамбль із трьох моделей, який показав найкращі результати на тестовій вибірці (2003 зображення набору HAM10000).
 
 ## Технології
 
 | Частина | Технології |
-|---|---|
-| Серверна частина | Python, FastAPI, Uvicorn, Pydantic, SQLAlchemy, Alembic |
-| База даних | PostgreSQL |
-| Машинне навчання | TensorFlow (Keras), OpenCV, NumPy, scikit-learn |
-| ШІ-пояснення | Gemini API |
-| Клієнтська частина | Angular, TypeScript, Angular Material, RxJS |
-| Документи й пошта | ReportLab, SMTP |
-| Розгортання | Docker, Docker Compose, Nginx, Caddy, Microsoft Azure |
-| Тестування | pytest, Vitest, Playwright |
+|:---|:---|
+| **Серверна частина** | Python, FastAPI, Uvicorn, Pydantic, SQLAlchemy, Alembic |
+| **База даних** | PostgreSQL |
+| **Машинне навчання** | TensorFlow (Keras), OpenCV, NumPy, scikit-learn |
+| **ШІ-пояснення** | Gemini API |
+| **Клієнтська частина** | Angular, TypeScript, Angular Material, RxJS |
+| **Документи й пошта** | ReportLab, SMTP |
+| **Розгортання** | Docker, Docker Compose, Nginx, Caddy, Microsoft Azure |
+| **Тестування** | pytest, Vitest, Playwright |
 
 ## Структура проєкту
 
